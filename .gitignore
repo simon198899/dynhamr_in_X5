@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+*.egg
+
+# Models & Data (large binary files)
+*.pkl
+*.pth
+*.onnx
+*.npz
+*.onnx.data
+
+# Archives
+*.zip
+*.pdf
+*.tar.gz
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+*.swp
+*.swo
+*.log
+/tmp/
+*.output
+
+# Claude
+.claude/
+
+# Generated images
+*.jpg
+*.png
+*.bmp
+
+# Third-party code (keep only edge deployment)
+code/
+
+# Original paper implementations
+Hand-BMC-pytorch-main/
+mano_v1_2/
+
+# Large files
+*.bin
+*.data
+
+# Virtual env
+venv/
+.venv/
