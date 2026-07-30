@@ -15,8 +15,10 @@ dist/
 
 # Archives
 *.zip
-*.pdf
 *.tar.gz
+
+# Large assets (GIFs)
+code/assets/*.gif
 
 # IDE
 .vscode/
@@ -41,14 +43,10 @@ Thumbs.db
 *.png
 *.bmp
 
-# Third-party code (keep only edge deployment)
-code/
-
-# Original paper implementations
-Hand-BMC-pytorch-main/
+# MANO model data (too large)
 mano_v1_2/
 
-# Large files
+# Large binary files
 *.bin
 *.data
 
